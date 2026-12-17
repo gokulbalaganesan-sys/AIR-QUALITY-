@@ -1,0 +1,27 @@
+AIRPULSE HISTORICAL DATA CLEANING REPORT
+============================================
+Raw input: C:\Users\Cheru Karthik S\OneDrive\Desktop\Airpulse\data\historical_station_observations.csv
+Rows read: 1,091,206
+Structurally valid, unflagged rows: 871,547
+Structurally valid, flagged rows for review: 217,430
+Rejected rows (kept separately with reasons): 2,229
+Timestamp range (UTC): 2024-12-16 21:30:00+00:00 to 2026-12-16 15:30:00+00:00
+
+Original quality_status counts:
+  flagged_review: 217,430
+  missing_value: 2,229
+  raw_unreviewed: 871,547
+
+Output files:
+  Cleaned unflagged data: C:\Users\Cheru Karthik S\OneDrive\Desktop\Airpulse\data\historical_station_observations_cleaned.csv
+  Flagged review data: C:\Users\Cheru Karthik S\OneDrive\Desktop\Airpulse\data\historical_station_observations_flagged_review.csv
+  Rejected rows and reasons: C:\Users\Cheru Karthik S\OneDrive\Desktop\Airpulse\data\historical_station_observations_rejected.csv
+  Pollutant/unit summary: C:\Users\Cheru Karthik S\OneDrive\Desktop\Airpulse\validation\historical_cleaning_summary.csv
+
+Important interpretation:
+  - The raw source CSV was not modified.
+  - Flagged measurements were separated, not silently discarded.
+  - Missing or invalid values were not imputed.
+  - No statistical outliers were automatically removed.
+  - Unflagged means no OpenAQ flag was returned; it is not independent scientific validation.
+  - Original units were preserved; convert units only with pollutant-specific rules.
